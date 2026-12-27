@@ -1,0 +1,4 @@
+# All pages carry noindex. Crawlers need access to read this directive.
+User-agent: *
+Disallow: /assets/consultation.mp4
+Disallow: /assets/credits.txt
